@@ -9,3 +9,7 @@ Graduate assignments on language modeling, sequence labeling, and sentiment anal
 | [Prompting for sentiment classification](hw-03/) | Compare learned continuous prompts with text instructions for classifying sentiment. |
 
 The notebooks contain the coursework source and start with cleared outputs. Supply the original inputs from your authorized local copy or the linked public sources. The examples here use invented inputs or aggregate evaluation results.
+
+## From language modeling to token labels
+
+[Homework 1](hw-01/) keeps saved next-word predictions alongside the notebook. [Homework 2](hw-02/README.md#worked-token-alignment-example) illustrates how named-entity spans and grammatical labels line up with the same token sequence. [Homework 3](hw-03/) reports sentiment models separately.
