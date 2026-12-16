@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+Unigram, bigram and trigram models vary how many preceding tokens influence a prediction. The feed-forward model maps a fixed input context to vocabulary scores. Treat lemmatization as a preprocessing condition and compare the saved prediction rows under matching input text. Perplexity is best compared under the same tokenization and split.
+
 ## Results and examples
 
 Perplexity summarizes sequence likelihood. The submitted notebook and output CSVs also record predicted words for the test cases.

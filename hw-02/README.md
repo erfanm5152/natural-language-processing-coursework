@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+For NER, the task is to identify entity boundaries and classes in a token sequence. For POS, the label describes the grammatical role of each token. The recurrent POS model can learn from token order. Compare its per-tag results with the baseline using the original labels and report rare-tag errors separately from the overall score.
+
 ## Results and examples
 
 Read per-tag metrics and example sequences alongside aggregate scores, especially for less frequent types.

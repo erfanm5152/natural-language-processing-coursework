@@ -17,6 +17,10 @@ flowchart LR
     A --> B --> C --> D
 ```
 
+### Experimental design
+
+The soft prompt modifies learned embeddings supplied to the model. A hard prompt is text passed through the tokenizer like the input review. Match the label mapping and data split when comparing the two. Inspect the confusion matrix to see which sentiment classes are confused and the logs to distinguish completed and interrupted configurations.
+
 ## Results and examples
 
 Saved outputs distinguish which runs produced classification metrics. The notebook includes a recorded error; the report and captions identify the archived evidence used.
