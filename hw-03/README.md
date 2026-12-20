@@ -25,7 +25,7 @@ The soft prompt modifies learned embeddings supplied to the model. A hard prompt
 
 ## Results and examples
 
-Saved outputs distinguish which runs produced classification metrics. The notebook includes a recorded error; the report and captions identify the archived evidence used.
+Compare sentiment runs on the same held-out split and evaluate each prompt format separately.
 
 ## Reproduce the work
 

@@ -19,11 +19,11 @@ flowchart LR
 
 ### Experimental design
 
-Unigram, bigram and trigram models vary how many preceding tokens influence a prediction. The feed-forward model maps a fixed input context to vocabulary scores. Treat lemmatization as a preprocessing condition and compare the saved prediction rows under matching input text. Perplexity is best compared under the same tokenization and split.
+Unigram, bigram and trigram models vary how many preceding tokens influence a prediction. The feed-forward model maps a fixed input context to vocabulary scores. Treat lemmatization as a preprocessing condition and compare the locally generated prediction rows under matching input text. Perplexity is best compared under the same tokenization and split.
 
 ## Results and examples
 
-Perplexity summarizes sequence likelihood. The submitted notebook and output CSVs also record predicted words for the test cases.
+Perplexity summarizes sequence likelihood. Run the notebook with authorized local data to generate predictions.
 
 ## Reproduce the work
 
@@ -34,3 +34,7 @@ Python, PyTorch, pandas and NLP preprocessing packages used in the notebook. The
 ## Submitted artifacts
 
 - [notebook.ipynb](notebook.ipynb)
+
+### Synthetic context example
+
+Consider two invented tokens following the same prefix, 'the robot'. If a worked example assigns the continuations 'waited' and 'moved' probabilities 0.7 and 0.3, the negative log-likelihood for 'waited' is approximately 0.357. The corresponding one-token perplexity is about 1.43. Changing the preceding context changes the distribution available to a bigram or trigram model.

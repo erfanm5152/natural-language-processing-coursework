@@ -12,4 +12,6 @@ The notebooks contain the coursework source and start with cleared outputs. Supp
 
 ## From language modeling to token labels
 
-[Homework 1](hw-01/) keeps saved next-word predictions alongside the notebook. [Homework 2](hw-02/README.md#worked-token-alignment-example) illustrates how named-entity spans and grammatical labels line up with the same token sequence. [Homework 3](hw-03/) reports sentiment models separately.
+[Homework 1](hw-01/) includes a synthetic example of next-word scoring. [Homework 2](hw-02/README.md#worked-token-alignment-example) illustrates how named-entity spans and grammatical labels line up with the same token sequence. [Homework 3](hw-03/) reports sentiment models separately.
+
+[Synthetic context example](hw-01/README.md#synthetic-context-example).
